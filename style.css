@@ -1,0 +1,213 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: rgb(51, 105, 193);
+}
+.main{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 1em 0 0 0 ;
+}
+.cantainer{
+  width: 350px;
+  height: 60px;
+  background: rgba(81, 154, 233, 0.196);
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(118, 108, 108, 0.2); 
+  box-shadow: 0 4px 30px rgba(45, 45, 45, 0.1);
+}
+h1{
+  text-align: center;
+  margin: 4.5em 0 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+  letter-spacing: 3px;
+}
+
+.cantainer input{
+  height: 45px;
+  width: 250px;
+  margin: 0.5em 0.5em;
+  color: rgb(211, 221, 235);
+  padding: 0 0.5em;
+  border: none;
+   background: rgba(84, 142, 235, 0.15);
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(118, 108, 108, 0.2); 
+  box-shadow: 0 4px 30px rgba(45, 45, 45, 0.1);
+  outline: none;
+}
+input::placeholder{
+  color: rgb(202, 222, 244);
+  font-family: sans-serif;
+}
+
+.cantainer button{
+  height: 45px;
+  width: 70px;
+ color: rgb(202, 222, 244);
+ font-family: Arial, Helvetica, sans-serif;
+     background: rgba(97, 143, 216, 0.15);
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(118, 108, 108, 0.2); 
+  box-shadow: 0 4px 30px rgba(45, 45, 45, 0.1);
+}
+
+button:hover{
+  background-color: rgb(51, 105, 193);
+}
+
+button:active{
+  background-color: rgb(51, 105, 193);
+}
+
+#weatherReport{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.report{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 1em 0;
+  width: 350px;
+  height: 280px;
+  background: rgba(81, 154, 233, 0.196);
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(118, 108, 108, 0.2); 
+  box-shadow: 0 4px 30px rgba(45, 45, 45, 0.1);
+}
+
+.weatherName{
+  color: rgb(255, 255, 255);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+}
+.weatherIcon{
+  width: 100px;
+}
+
+.weatherDesp{
+  font-size:1rem ;
+  color:white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.weatherTemp{
+  font-size: 1.5rem;
+  color:white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.report h5{
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(251, 252, 253);
+}
+
+.warning{
+  height: 40px;
+  width: 350px;
+  margin: 1em auto;
+  padding: 0.5em 0;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  color: rgb(211, 46, 46);
+  background: rgba(81, 154, 233, 0.196);
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(118, 108, 108, 0.2); 
+  box-shadow: 0 4px 30px rgba(45, 45, 45, 0.1);
+}
+
+.loading{
+   height: 40px;
+  width: 350px;
+  margin: 1em auto;
+  padding: 0.5em 0;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  color: rgb(173, 197, 241);
+  background: rgba(81, 154, 233, 0.196);
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(118, 108, 108, 0.2); 
+  box-shadow: 0 4px 30px rgba(45, 45, 45, 0.1);
+}
+
+/* Sunny weather - warm colors */
+.sunny-bg {
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%) !important;
+  color: #333 !important;
+}
+
+.sunny-bg h2, .sunny-bg h3, .sunny-bg h4 {
+  color: #333 !important;
+}
+
+/* Cloudy weather - gray tones */
+.cloudy-bg {
+  background: linear-gradient(135deg, #bdc3c7 0%, #2c3e50 100%) !important;
+  color: white !important;
+}
+
+.cloudy-bg h2, .cloudy-bg h3, .cloudy-bg h4, .cloudy-bg h5 {
+  color: white !important;
+}
+
+/* Rainy weather - blue/dark */
+.rainy-bg {
+  background: linear-gradient(135deg, #5f72bd 0%, #9b23ea 100%) !important;
+  color: white !important;
+}
+
+.rainy-bg h2, .rainy-bg h3, .rainy-bg h4, .rainy-bg h5 {
+  color: white !important;
+}
+
+/* Snowy weather - light blue/white */
+.snowy-bg {
+  background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%) !important;
+  color: #333 !important;
+}
+
+.snowy-bg h2, .snowy-bg h3, .snowy-bg h4 {
+  color: #333 !important;
+}
+
+/* Stormy weather - dark purple */
+.stormy-bg {
+  background: linear-gradient(135deg, #434343 0%, #000000 100%) !important;
+  color: white !important;
+}
+
+.stormy-bg h2, .stormy-bg h3, .stormy-bg h4, .stormy-bg h5 {
+  color: white !important;
+}
+
+/* Default - keep your original style */
+.default-bg {
+  background: rgba(81, 154, 233, 0.196);
+  backdrop-filter: blur(10px);
+}
