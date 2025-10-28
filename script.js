@@ -103,7 +103,6 @@ function DisplayWeather(weather) {
       <h5>💨 Wind: ${weather.getWindSpeed()} m/s</h5>
     </div>
   `;
-  report.classList.add("show");
 }
 
 let searchInput = document.getElementById("searchCity");
@@ -122,7 +121,7 @@ async function handleSearch() {
     }, 3000);
     return;
   }
-  searchBtn.disabled = true;
+
   searchInput.value = "";
   message.textContent = "🌤️ Weather is loading...";
   message.classList.add("loading");
@@ -145,11 +144,9 @@ async function handleSearch() {
     }
     DisplayWeather(weather);
   } catch (error) {
-    console.log(error);
-  } finally {
-    searchBtn.disabled = false;
+    console.log(error);}
+
   }
-}
 
 searchBtn.addEventListener("click", handleSearch);
 
