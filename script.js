@@ -68,10 +68,9 @@ function DisplayWeather(weather) {
   const iconCode = weather.getIcon();
   const iconUrl = `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
 
-  // 🆕 Get weather condition
   const weatherCondition = weather.getDescription().toLowerCase();
 
-  // 🆕 Determine background class
+
   let bgClass = "";
   if (
     weatherCondition.includes("clear") ||
@@ -134,7 +133,7 @@ async function handleSearch() {
     let weather = await fetchWeather(searchInp);
 
     if (!weather) {
-      message.textContent = "⚠️ Enter the correct City Name";
+      message.textContent = `⚠️ Not found '${searchInp}' place`;
       message.classList.add("warning");
       setTimeout(() => {
         message.textContent = "";
